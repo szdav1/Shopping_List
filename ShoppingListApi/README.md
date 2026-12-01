@@ -129,21 +129,21 @@ The schema contains:
 
 ## Main API routes
 
-| Area | Route | Methods |
-|---|---|---|
-| Users | `/api/users/register` | `POST` |
-| Users | `/api/users/login` | `POST` |
-| Users | `/api/users/me` | `GET` |
-| Users | `/api/users/logout` | `POST` |
-| Users | `/api/users/password/reset` | `POST` |
-| Lists | `/api/lists` | `POST`, `GET` |
-| Lists | `/api/lists/{listId}` | `GET`, `PATCH`, `DELETE` |
-| Archive | `/api/lists/archive` | `GET` |
-| Archive | `/api/lists/{listId}/restore` | `POST` |
-| Items | `/api/lists/{listId}/items` | `POST` |
-| Items | `/api/lists/{listId}/items/{itemId}` | `DELETE` |
-| Shares | `/api/lists/{listId}/shares` | `GET` |
-| Shares | `/api/lists/{listId}/shares/{username}` | `PUT`, `DELETE` |
+| Area    | Route                                   | Methods                  |
+| ------- | --------------------------------------- | ------------------------ |
+| Users   | `/api/users/register`                   | `POST`                   |
+| Users   | `/api/users/login`                      | `POST`                   |
+| Users   | `/api/users/me`                         | `GET`                    |
+| Users   | `/api/users/logout`                     | `POST`                   |
+| Users   | `/api/users/password/reset`             | `POST`                   |
+| Lists   | `/api/lists`                            | `POST`, `GET`            |
+| Lists   | `/api/lists/{listId}`                   | `GET`, `PATCH`, `DELETE` |
+| Archive | `/api/lists/archive`                    | `GET`                    |
+| Archive | `/api/lists/{listId}/restore`           | `POST`                   |
+| Items   | `/api/lists/{listId}/items`             | `POST`                   |
+| Items   | `/api/lists/{listId}/items/{itemId}`    | `DELETE`                 |
+| Shares  | `/api/lists/{listId}/shares`            | `GET`                    |
+| Shares  | `/api/lists/{listId}/shares/{username}` | `PUT`, `DELETE`          |
 
 Most routes require `Authorization: Bearer <accessToken>`. See
 `docs/ApiDocumentation.txt` for request and response examples.
